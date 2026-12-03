@@ -52,7 +52,6 @@ CCTV12,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/ysp
 CCTV12,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/migu.js/673168185
 CCTV12,http://74.91.26.218:82/live/cctv12hd.m3u8
 CCTV12,http://192.151.150.154/live/cctv12hd.m3u8
-CCTV12,http://171.8.86.123:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV13,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/ysp.js/cctv13
 CCTV13,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/migu.js/608807423
 CCTV13,http://74.91.26.218:82/live/cctv13hd.m3u8
@@ -108,8 +107,8 @@ CGTN阿拉伯语,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/mai
 CGTN阿拉伯语,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/migu.js/609154345
 CGTN阿拉伯语,https://0472.org/hls/cgtna.m3u8
 卫视频道,#genre#
-湖南卫视,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/ysp.js/hunws
 湖南卫视,https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
+湖南卫视,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/ysp.js/hunws
 湖南卫视,http://219.140.4.76:7777/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
 湖南卫视,http://219.139.231.209:7777/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
 浙江卫视,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/ysp.js/zjws
@@ -127,7 +126,6 @@ CGTN阿拉伯语,https://0472.org/hls/cgtna.m3u8
 江苏卫视,http://121.29.157.53:7788/623899368
 江苏卫视,https://stream2.jlntv.cn/sytv/sd/live.m3u8
 安徽卫视,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/ysp.js/ahws
-安徽卫视,https://iptv.catvod.com/catvod.php?id=ahws
 重庆卫视,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/ysp.js/cqws
 重庆卫视,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/migu.js/738910914
 重庆卫视,https://p2.ioioz.com/videojs.php?id=https://sjlivecdn9.cbg.cn/202612022106/app_2/_definst_/ls_2.stream/chunklist.m3u8
@@ -268,7 +266,6 @@ IPTV中文国际,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/mai
 广东体育,http://cdn2.163189.xyz/live/gdty/stream.m3u8
 广东影视,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/migu.js/614961829
 广东珠江,http://cdn2.163189.xyz/live/gdzj/stream.m3u8
-广东珠江,http://218.13.139.26:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 广东珠江,http://121.9.14.195:50085/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
 ☘️海南省,#genre#
 海南新闻,http://hainan.lbds.us.ci/?id=3
@@ -292,6 +289,7 @@ IPTV中文国际,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/mai
 任丘综合,https://jwcdnqx.hebyun.com.cn/live/rqtv1/1500k/tzwj_video.m3u8
 兴隆综合,https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
 平泉综合,https://jwcdnqx.hebyun.com.cn/live/pqzh/1500k/tzwj_video.m3u8
+清河经济综艺,https://jwcdnqx.hebyun.com.cn/live/qinghe1/1500k/tzwj_video.m3u8
 ☘️江苏省,#genre#
 江苏国际,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/migu.js/626064674
 江苏新闻,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/migu.js/626064693
@@ -400,8 +398,6 @@ IPTV中文国际,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/mai
 经典香港电影,http://121.29.157.53:7788/625703337
 香港卫视,http://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8
 香港卫视,https://piccpndali.v.myalicdn.com/audio/xianggangweishi_2.m3u8
-亚洲卫视,https://fenghuang.tv12.xyz/173.m3u8
-TVBS,https://hrtv.118138.xyz/hr/VFZCUw.m3u8
 TVBS新闻台,https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8
 TVBS欢乐台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477068.m3u8
 TVBS亚洲,http://38.64.72.148:80/hls/modn/list/4005/chunklist0.m3u8
@@ -416,10 +412,8 @@ TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8
 中天新聞台,https://my5353.com/ztxw
 中视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476983.m3u8
 中视,http://37.27.111.214:8080/live/7/hls.m3u8
-民视影剧台,https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8
 民视影剧台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708947.m3u8
 大立电视台,http://www.dalitv.com.tw:4568/live/dali/index.m3u8
-八大精彩,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477035.m3u8
 TVB Plus,https://vdm6-hw.nbgdsygs.com/live/h6-2.flv
 tvN,https://backup.760515.xyz/playlist/tvN-playlist.m3u8
 寰宇新聞台,https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/live-audio_1=96000-video=2499968.m3u8
@@ -427,14 +421,13 @@ ZooMoo,https://zoomoo-samsungau.amagi.tv:443/playlist1080p.m3u8
 公视戏剧,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476298.m3u8
 半岛新闻,http://live-hls-web-aja.getaj.net/AJA/02.m3u8?zshijd
 华视,http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
-寰宇新闻,https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze7.m3u8
 人间卫视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488957.m3u8
 三立戏剧,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476288.m3u8
 亚洲新闻,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8
 亚洲新闻,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8
 CNN,https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
-CNN,https://jmp2.uk/stvp-GBBD8000016N
 CNN,https://jmp2.uk/stvp-ATBD800001VA
+CNN,https://jmp2.uk/stvp-GBBD8000016N
 CNA,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
 ☘️轮播台,#genre#
 电影_周星驰,https://lbds.us.ci/11336587
@@ -601,6 +594,7 @@ France 24 English,https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/mas
 France 24 Français,https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8
 Guangdong Satellite TV,https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8
 Hebei TV (2160p),https://event.pull.hebtv.com/live/live101.m3u8
+HOY77,https://cdn6.cc.cd/163189/hoy
 HOY78,http://cdn.163189.xyz/live/hoy/stream.m3u8
 KNBC,https://nbculocallive.akamaized.net/hls/live/2037084/losangeles/stream1/master.m3u8
 Lanzhou Comprehensive News Channel,https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
@@ -631,22 +625,18 @@ RTM Roll,https://d1sq2slp9afh7o.cloudfront.net/smil:roll/chunklist_b2596000_slEN
 RTM Snap,https://d1sq2slp9afh7o.cloudfront.net/smil:snap/chunklist_b2596000_slENG.m3u8
 Siping TV,http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
 TRT World,https://tv-trtworld.medya.trt.com.tr/master_1080.m3u8
-TVBJ2,https://hrtv.118138.xyz/hr/VFZCIEoy.m3u8
 ViuTV,https://10.fast.hidns.vip/163189/viu/
 ViuTVsix,https://10.fast.hidns.vip/163189/viu6/
 Wild Earth,https://wildearth-plex.amagi.tv/masterR1080p.m3u8
 WionNews,https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 Xinjiang TV 2,https://hls.quklive.com/live/play-sh-21.quklive.com/1777511615189085.m3u8?auth_key=2092871636-a39d8614688744d0b170b856b086ba80-0-33900446b83fa0b5befeb6bedbcd51a0
-三立都会台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476232.m3u8
 东森幼幼台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476246.m3u8
 东森洋片台,https://live.catvod.com/live.php?id=ettvwestern
 东森综合,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476987.m3u8
 东森超视,http://38.64.72.148:80/hls/modn/list/2013/chunklist0.m3u8
 东森超视,http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
-中天综合台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477084.m3u8
 丽江古城万古楼遥望玉龙雪山,https://gcalic.v.myalicdn.com/gc/ljgcwglytylxs_1/index.m3u8
 亚洲新闻台,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
-八大娱乐台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477064.m3u8
 八大戏剧台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488934.m3u8
 八大第一台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477071.m3u8
 公视台语台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476235.m3u8
@@ -655,13 +645,11 @@ Xinjiang TV 2,https://hls.quklive.com/live/play-sh-21.quklive.com/17775116151890
 大愛電視台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477082.m3u8
 春晚2025,https://res.cctvnews.cctv.com/video/3005/record/cctv/merge1/133396667284143308839013005/8fbd6180bdef4da19f6155cf6b4652e1-4.m3u8
 格尔木新闻综合,https://miku-live-hls-gemwkl-tv.geermurmt.cn/gemwkl-tv/xwzh.m3u8?sign=bd290c67d513b07aa49842b8aedd02c2&t=1876791311
-民视台湾台,https://hrtv.118138.xyz/hr/5rCR6KeG5Y-w5rm-.m3u8
-民视旅游台,https://hrtv.118138.xyz/hr/5rCR6KeG5peF5ri4.m3u8
-民视综艺台,https://hrtv.118138.xyz/hr/5rCR6KeG57u86Im6.m3u8
 江津经济生活,http://222.179.155.21:1935/ch0.m3u8
 熊猫直播,https://gcwbndali.v.myalicdn.com/gcwbnd/ipanda1000_2/index.m3u8
 磐石综合,http://stream3.jlntv.cn:80/aac_psgb/sd/live.m3u8
 福州广播电视台新闻综合频道 (FZTV-1) (1080p),http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
 红牛REDBULL TV,https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
+纬来戏剧台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477067.m3u8
 贵州省兴义市万峰林,https://gcalic.v.myalicdn.com/gc/xywfl_1/index.m3u8
 辽源新闻综合 [Geo-blocked],https://stream2.jlntv.cn/liaoyuan1/sd/live.m3u8
