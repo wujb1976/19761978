@@ -27,8 +27,8 @@ jobs:
       
       - name: 提交更改
         run: |
-          git config --local user.email "2856364053@qq.com"
-          git config --local user.name "adminouyang"
+          git config --local user.email "wujb1976@126.com"
+          git config --local user.name "wujb1976"
           git add .
           git commit -m "action: `date`"
           git push -f
