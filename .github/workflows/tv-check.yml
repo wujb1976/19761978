@@ -48,15 +48,6 @@ jobs:
           path: py/iptv/output/sort.log
           if-no-files-found: ignore
 
-      # 关键修复：提交前先把远端最新提交拉取并变基。
-      # 检测跑了 20 多分钟，期间其他工作流/手动提交可能已经更新了 main，
-      # 不拉取就推送会报 "Your branch and 'origin/main' have diverged"（non-fast-forward）。
-      - name: Pull remote changes
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git pull --rebase origin main
-
       - name: Commit results
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
