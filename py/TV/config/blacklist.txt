@@ -405,3 +405,5 @@ keke.kandiantv.cn:80
 101.66.199.40:9901
 iptv.raind.fun:443
 101.66.194.188:9901
+49.66.187.254:60001
+mursor.ottiptv.cc:443
