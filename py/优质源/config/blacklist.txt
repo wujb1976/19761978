@@ -161,3 +161,7 @@ www.yahao.host
 50.7.233.114
 128.14.206.166
 vdm6-hw.nbgdsygs.com
+171.12.189.160
+106.46.119.62
+fast.hidns.vip
+satellitepull.cnr.cn
