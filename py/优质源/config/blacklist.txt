@@ -165,3 +165,6 @@ vdm6-hw.nbgdsygs.com
 106.46.119.62
 fast.hidns.vip
 satellitepull.cnr.cn
+175.0.79.89
+124.165.188.116
+dspdhls.appcoo.com
