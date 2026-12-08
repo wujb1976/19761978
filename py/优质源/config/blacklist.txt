@@ -168,3 +168,9 @@ satellitepull.cnr.cn
 175.0.79.89
 124.165.188.116
 dspdhls.appcoo.com
+222.89.19.132
+42.94.209.175
+cdn6.123.rr.kg
+121.29.157.53
+go.kdsvip.top
+cc.123.rr.kg
