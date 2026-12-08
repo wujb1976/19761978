@@ -1,7 +1,7 @@
 去重统计报告
-生成时间: 2026-12-07 07:47:32
+生成时间: 2026-12-08 01:51:24
 IP类型: IPV4
-频道数量: 628
-唯一URL数量: 1300
+频道数量: 621
+唯一URL数量: 1312
 TXT文件: py/TV/output/ipv4/result.txt
 M3U文件: py/TV/output/ipv4/result.m3u
